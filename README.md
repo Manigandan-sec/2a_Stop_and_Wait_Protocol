@@ -40,7 +40,9 @@ while True:
         break 
 ```
 ## OUTPUT
-<img width="1921" height="1082" alt="image" src="https://github.com/user-attachments/assets/a209aaca-8c61-491c-80d6-7b6d3c7eacec" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5ff3aed4-498b-418e-9999-84ad8fe5ec6d" />
+
+
 
 ## RESULT
 Thus, python program to perform stop and wait protocol was successfully executed.
